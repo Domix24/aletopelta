@@ -4,8 +4,8 @@ defmodule Aletopelta.MixProject do
   def project do
     [
       app: :aletopelta,
-      version: "0.11.0",
-      elixir: "~> 1.18",
+      version: "0.12.0",
+      elixir: "~> 1.20",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
       aliases: aliases(),
