@@ -57,8 +57,11 @@ defmodule Aletopelta.Year2026.Day07 do
     @type input() :: list(binary())
     @type output() :: {non_neg_integer(), non_neg_integer()}
 
-    #    @spec parse_input(input()) :: %{binary() => [{atom(), [non_neg_integer() | binary()]}]}
-    @spec parse_input(input()) :: %{binary() => [any()]}
+    @spec parse_input(input()) :: %{
+            binary() => [
+              {atom(), {binary(), binary()} | {[integer()], binary()} | [non_neg_integer()]}
+            ]
+          }
     def parse_input(input) do
       input
       |> Enum.map(fn line ->
