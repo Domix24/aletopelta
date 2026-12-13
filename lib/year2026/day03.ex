@@ -50,7 +50,7 @@ defmodule Aletopelta.Year2026.Day03 do
 
     defp count({{x, _}, _}, map, kx, ky), do: count(x, map, {kx, ky}, x - kx)
 
-    defp count(x, map, {kx, ky}, delta),
+    defp count(_, map, {kx, ky}, delta),
       do:
         Enum.count([{0, delta}, {delta, 0}], fn {dx, dy} ->
           Map.get(map, {kx + dx, ky + dy}) === :tree
